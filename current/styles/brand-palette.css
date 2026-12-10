@@ -1,0 +1,200 @@
+/* PSC brand system. The four supplied colours are the source of truth.
+   Darker teal is used for readable action labels; amber always carries dark ink.
+   Product photographs, manufacturer marks and the existing PSC logo stay original. */
+:root{
+  --brand-teal:#22a79e;
+  --brand-amber:#f2a62c;
+  --brand-aqua:#93cdca;
+  --brand-deep:#103d40;
+  --brand-action:#147d77;
+  --brand-action-hover:#0e625e;
+  --brand-ink:#103d40;
+  --brand-muted:#4d6b6d;
+  --brand-canvas:#f7fbfa;
+  --brand-paper:#fff;
+  --brand-soft:#eaf5f3;
+  --brand-wash:#f1f8f7;
+  --brand-line:#ccdfdc;
+  --brand-line-strong:#91b6b3;
+  --brand-amber-soft:#fff3dd;
+  --brand-amber-ink:#80500c;
+  --brand-shadow:0 12px 36px #103d400d;
+  --brand-focus:0 0 0 3px #22a79e33;
+  --ws50-paper:var(--brand-canvas);--ws50-ink:var(--brand-deep);--ws50-muted:var(--brand-muted);
+  --ws50-line:var(--brand-line);--ws50-teal:var(--brand-action);--ws50-white:#fff;
+  /* Bridge existing component vocabularies to a single palette. */
+  --teal:var(--brand-teal);--teal-dark:var(--brand-action);--teal-soft:var(--brand-soft);
+  --orange:var(--brand-action);--orange2:var(--brand-teal);
+  --ink:var(--brand-ink);--ink2:var(--brand-deep);--muted:var(--brand-muted);
+  --paper:var(--brand-paper);--soft:var(--brand-wash);--line:var(--brand-line);
+  --deep:var(--brand-deep);--accent:var(--brand-aqua);--hero:var(--brand-deep);
+  --psc-teal:var(--brand-teal);--psc-teal-dark:var(--brand-action);
+  --psc-ink:var(--brand-ink);--psc-muted:var(--brand-muted);
+  --psc-canvas:var(--brand-canvas);--psc-surface:var(--brand-paper);--psc-line:var(--brand-line);
+  --psc-site-paper:var(--brand-canvas);--psc-focus:var(--brand-focus);
+  --ps-ink:var(--brand-ink);--ps-muted:var(--brand-muted);--ps-paper:var(--brand-canvas);
+  --ps-sage:var(--brand-soft);--ps-line:var(--brand-line);--ps-accent:var(--brand-action);
+  --ps-ui-ink:var(--brand-ink);--ps-ui-muted:var(--brand-muted);--ps-ui-accent:var(--brand-action);
+  --sky-ink:var(--brand-ink);--sky-muted:var(--brand-muted);--sky-blue:var(--brand-soft);
+  --sky-mint:var(--brand-soft);--sky-lemon:var(--brand-amber-soft);--sky-peach:var(--brand-wash);
+  --sky-paper:var(--brand-paper);--sky-ground:var(--brand-canvas);--sky-line:var(--brand-line);
+  --v48-bg:var(--brand-canvas);--v48-paper:var(--brand-paper);--v48-ink:var(--brand-ink);
+  --v48-muted:var(--brand-muted);--v48-line:var(--brand-line);--v48-line-strong:var(--brand-line-strong);
+  --v48-navy:var(--brand-deep);--v48-teal:var(--brand-action);--v48-teal-soft:var(--brand-soft);
+  --v48-coral:var(--brand-amber);--v48-coral-soft:var(--brand-amber-soft);
+  --v48-blue-soft:var(--brand-wash);--v48-sage:var(--brand-soft);--v48-sand:var(--brand-amber-soft);
+  --v44-paper:var(--brand-canvas);--v44-cream:var(--brand-paper);--v44-ink:var(--brand-ink);
+  --v44-muted:var(--brand-muted);--v44-line:var(--brand-line);--v44-line-strong:var(--brand-line-strong);
+  --v44-deep:var(--brand-deep);--v44-teal:var(--brand-teal);--v44-teal-dark:var(--brand-action);
+  --v44-mint:var(--brand-soft);--v44-lilac:var(--brand-aqua);--v44-lilac-soft:var(--brand-wash);
+  --v44-blue:var(--brand-soft);--v44-peach:var(--brand-amber-soft);--v44-sun:var(--brand-amber-soft);
+  --v44-coral:var(--brand-amber);--v44-canvas:var(--brand-canvas);--v44-surface:var(--brand-paper);
+  --v44-surface-soft:var(--brand-wash);--v44-rule:var(--brand-line);--v44-rule-strong:var(--brand-line-strong);
+  --v44-text:var(--brand-ink);--v44-muted-clean:var(--brand-muted);--v44-accent:var(--brand-action);
+}
+html,body,#app#app{background:var(--brand-canvas)!important;color:var(--brand-ink)}
+body{accent-color:var(--brand-action)}
+::selection{background:var(--brand-aqua);color:var(--brand-deep)}
+#app#app :is(.publicPage,.publicLanding,.home47,.psExperience,.appShell,.mainArea,.contentWrap){background-color:var(--brand-canvas)!important;color:var(--brand-ink)}
+#app#app :is(h1,h2,h3,h4){color:var(--brand-ink)}
+#app#app :is(input,textarea,select){color:var(--brand-ink);accent-color:var(--brand-action);border-color:var(--brand-line)}
+#app#app :is(input,textarea)::placeholder{color:#637f80;opacity:1}
+#app#app :is(button,input,select,textarea,a,summary):focus-visible{outline:3px solid var(--brand-action)!important;outline-offset:3px}
+#app#app :is(input,textarea,select):focus{border-color:var(--brand-action)!important}
+
+/* The doubled application ID intentionally outranks legacy component overrides.
+   This final colour layer keeps layout rules and component behaviour intact. */
+/* One action hierarchy throughout public, customer and staff pages. */
+#app#app :is(.button.primary,.button.dark,.psTextLink.primary,.publicPortalBtn,.pillBasket,.mobileCartButton){background:var(--brand-action)!important;border-color:var(--brand-action)!important;color:#fff!important;box-shadow:none!important}
+#app#app :is(.button.primary,.button.dark,.psTextLink.primary,.publicPortalBtn,.pillBasket):hover{background:var(--brand-action-hover)!important;border-color:var(--brand-action-hover)!important}
+#app#app :is(.button.outline,.button.light,.psTextLink:not(.primary)){background:var(--brand-paper)!important;border-color:var(--brand-line-strong)!important;color:var(--brand-deep)!important}
+#app#app :is(.button.outline,.button.light,.psTextLink:not(.primary)):hover{background:var(--brand-soft)!important;border-color:var(--brand-action)!important}
+#app#app :is(.textAction,.buyerReferenceLink,.buyerHistoryItemsButton,.pscHomeAll){color:var(--brand-action)!important}
+#app#app :is(.button,.psTextLink):disabled{background:var(--brand-wash)!important;color:var(--brand-muted)!important;border-color:var(--brand-line)!important;box-shadow:none!important;transform:none}
+
+/* White headers keep the original logo crisp and its teal visually related. */
+#app#app :is(.masterPublicHeader,.masterPortalHeader .topbar,.publicHeader){background:#fffffffa!important;border-bottom:1px solid var(--brand-line)!important;box-shadow:none!important}
+#app#app .masterDropdown>summary{background:var(--brand-soft)!important;color:var(--brand-deep)!important;border:1px solid var(--brand-line)}
+#app#app .masterDropdown[open]>summary{background:var(--brand-deep)!important;color:#fff!important;border-color:var(--brand-deep)}
+#app#app .masterNavPanel{background:var(--brand-paper)!important;border-color:var(--brand-line)!important;box-shadow:0 20px 64px #103d401a!important}
+#app#app .masterNavLink{color:var(--brand-deep)!important}
+#app#app :is(.masterNavLink:hover,.masterNavLink.is-current,.masterCampusOption.is-current){background:var(--brand-soft)!important;color:var(--brand-deep)!important}
+#app#app :is(.masterAccountSection,.masterNavSection,.masterCampusSection){border-color:var(--brand-line)!important}
+#app#app :is(.topbarSearch,.mobileSearchInput){background:var(--brand-wash)!important;border-color:var(--brand-line)!important;color:var(--brand-deep)!important}
+
+/* Signature hero: preserve the approved cloud photograph and product composition,
+   but give the scene a deep teal treatment instead of the previous sky blue. */
+#app#app .skyHero{background-color:var(--brand-deep)!important;background-image:linear-gradient(105deg,#103d40 0%,#103d40ed 42%,#147d7780 100%),url('/assets/sky/psc-clouds.png')!important;box-shadow:var(--brand-shadow)}
+#app#app .skyHero::before{background:linear-gradient(0deg,#103d4033,transparent 65%)!important}
+#app#app .skyHero h1{color:#fff!important}
+#app#app .skyHeroCopy>p{color:#d6eeea!important}
+#app#app .skyHero .psHomeSearch{background:#fff!important;border-color:#fff!important;box-shadow:0 8px 32px #05252626!important}
+#app#app .skyHero .psHomeSearch input{color:var(--brand-deep)!important}
+#app#app .skyHero .psHomeSearch .button{background:var(--brand-amber)!important;border-color:var(--brand-amber)!important;color:var(--brand-deep)!important}
+#app#app .skyHero .psHomeSearch .button:hover{background:#ffc15b!important;border-color:#ffc15b!important}
+#app#app .skyHero .psHeroSecondary .psTextLink{background:transparent!important;border-color:var(--brand-aqua)!important;color:#fff!important}
+#app#app .skyHero .psHeroSecondary .psTextLink:hover{background:#ffffff14!important}
+#app#app .skyHero :is(.psHomeSuggestions,.psHomeSuggestions button,.skyStageCaption){color:#d6eeea!important}
+
+/* Repeated categories and baskets now share surfaces rather than rainbow cards. */
+#app#app :is(.psClinicalTile,.publicCategoryCard16,.buyerAction,.psSchoolCollectionTile,.pscHomeCategory,.psHomeGuideArt,.pscHomeGuideArt){background:var(--brand-soft)!important;color:var(--brand-deep)!important;border-color:var(--brand-line)!important}
+#app#app :is(.psClinicalTile,.publicCategoryCard16,.buyerAction,.psSchoolCollectionTile):nth-child(even){background:#d9eeeb!important}
+#app#app :is(.psClinicalTile,.publicCategoryCard16,.psSchoolCollectionTile,.pscHomeCategory):hover{background:#cce8e4!important;border-color:var(--brand-action)!important}
+#app#app :is(.publicCategoryCard16.active,.psSchoolCollectionTile.is-active){box-shadow:inset 0 0 0 2px var(--brand-action)!important}
+#app#app :is(.psSchoolCollectionTile,.psBasketCard,.psReadyBasketCard,.psBasketTile,.psHomeBasketCard){border-bottom:3px solid var(--brand-aqua)!important}
+#app#app :is(.psBasketCard,.psBasketBody,.psBasketCardBody,.psBasketCopy,.psBasketCardCopy){background:var(--brand-soft)!important}
+#app#app :is(.psHomeReturn,.psHomeCommunity,.homeCommunity,.psCommunityBand){background:var(--brand-soft)!important;color:var(--brand-deep)!important;border-color:var(--brand-line)!important}
+#app#app .psHomeJourney li{border-color:var(--brand-aqua)!important}
+#app#app .psHomeJourney li>span{color:var(--brand-action)!important}
+
+/* Catalogue and exact product photography remain clean white. */
+#app#app .publicCataloguePage .cataloguePublicHero{background:var(--brand-deep)!important;color:#fff!important;border-bottom:4px solid var(--brand-amber)!important}
+#app#app .cataloguePublicHero :is(h1,h2){color:#fff!important}
+#app#app .cataloguePublicHero p{color:#d6eeea!important}
+#app#app :is(.categoryHero,.catalogueCategoryHero){background:var(--brand-soft)!important;border-color:var(--brand-line)!important;color:var(--brand-deep)!important}
+#app#app :is(.categoryHero h1,.categoryHeroCount,.categoryHeroCount b,.categoryHeroCount span){color:var(--brand-deep)!important}
+#app#app :is(.publicCatalogueCard,.productCard.pscEditorialCard){background:#fff!important;border-color:var(--brand-line)!important}
+#app#app :is(.publicCatalogueCard,.productCard.pscEditorialCard):hover{border-color:var(--brand-action)!important;box-shadow:var(--brand-shadow)!important}
+#app#app :is(.publicCatalogueVisual,.productImageFrame,.productHeroVisual,.productDetailModal,.productModalShell,.pscFamilyModalShell){background:#fff!important;border-color:var(--brand-line)!important}
+#app#app :is(.publicCatalogueActions>.button,.publicCatalogueCard>.button){background:#fff!important;border-color:var(--brand-line-strong)!important;color:var(--brand-deep)!important}
+#app#app .publicCatalogueActions>.button:hover{background:var(--brand-soft)!important;border-color:var(--brand-action)!important}
+#app#app .publicCatalogueActions>.publicCatalogueWhatsApp{background:var(--brand-soft)!important;border-color:var(--brand-line)!important;color:var(--brand-action)!important}
+#app#app :is(.pscRetailPriceNotice,.psBasketReviewNote,.pscDhaScopeNote){background:var(--brand-amber-soft)!important;color:var(--brand-deep)!important;border-color:#efd5aa!important}
+#app#app .pscRetailPriceNotice strong{color:var(--brand-deep)!important}
+#app#app :is(.pscDhaMappingNote,.pscDhaLegend,.pscMappingNote,.publicDhaNote){background:var(--brand-wash)!important;color:var(--brand-muted)!important}
+#app#app :is(.pscPricePreview b,.productName,.publicCatalogueBody h3){color:var(--brand-deep)!important}
+#app#app :is(.publicCatalogueBody>p,.pscPricePreview small,.publicCatalogueCount){color:var(--brand-muted)!important}
+#app#app :is(.publicCatalogueControls .filterBar,.clinicalNeedRibbon,.needRibbon){background:#fff!important;border-color:var(--brand-line)!important}
+#app#app :is(.publicCatalogueControls .searchInput,.publicCatalogueControls select){background:var(--brand-wash)!important;color:var(--brand-deep)!important}
+#app#app :is(.productStickyBar,.requestDrawer,.psLiveRequest){background:var(--brand-wash)!important;border-color:var(--brand-line)!important}
+
+/* Customer home: warm, simple and quiet; the request table remains a table. */
+#app#app .appShell.pscOperatingShell.v381Shell.psPortalHomeShell{--ps-paper:var(--brand-canvas)}
+#app#app .appShell.pscOperatingShell.v381Shell.psPortalHomeShell :is(.mainArea,.contentWrap){background:var(--brand-canvas)!important}
+#app#app .appShell.pscOperatingShell.v381Shell .psPortalHome .psPortalWelcome{background:linear-gradient(115deg,#d9eeeb,#edf7f5)!important;border:1px solid var(--brand-line)!important;border-top:4px solid var(--brand-teal)!important}
+#app#app .psPortalWelcome :is(h1,h2){color:var(--brand-deep)!important}
+#app#app .psPortalWelcome p{color:var(--brand-muted)!important}
+#app#app .psPortalSearch{background:#fff!important;border:1px solid var(--brand-line)!important;box-shadow:var(--brand-shadow)!important}
+#app#app .psPortalHome :is(.psPortalAttention,.psPortalDraft,.buyerActionSection){background:#fff!important;border:1px solid var(--brand-line)!important;box-shadow:none!important}
+#app#app .psPortalHome .psPortalDraft{border-top:3px solid var(--brand-amber)!important}
+#app#app .appShell.pscOperatingShell.v381Shell .psPortalHome .pscHomeBrowseSeparated .pscHomeCategoryColumns>section{background:var(--brand-soft)!important;border-color:var(--brand-line)!important}
+#app#app .appShell.pscOperatingShell.v381Shell .psPortalHome .pscHomeBrowseSeparated .pscHomeCategoryColumns>.pscRequirementBrowse{background:var(--brand-wash)!important}
+#app#app .appShell.pscOperatingShell.v381Shell .psPortalHome .pscHomeCategory{background:#fff!important;color:var(--brand-deep)!important}
+#app#app :is(.psPortalAccountLinks button,.psPortalRowAction){background:#fff!important;border-color:var(--brand-line)!important;color:var(--brand-deep)!important}
+#app#app :is(.psPortalMore,.psPortalToolLinks){border-color:var(--brand-line)!important}
+#app#app :is(.psPortalMore>summary,.psPortalPrimaryLinks button){color:var(--brand-action)!important}
+#app#app :is(.psPortalHelp,.psPortalWorkshopEntry){background:var(--brand-deep)!important;color:#fff!important}
+#app#app .psPortalHelp :is(h2,.psTextLink){color:#fff!important}
+#app#app .psPortalHelp p{color:#d6eeea!important}
+
+/* Tables, staff panels and selected navigation use the same language. */
+#app#app :is(.dataTable,.buyerRepeatTable,.buyerCampusTable,.psPortalRequestsTable) th{background:var(--brand-soft)!important;color:var(--brand-deep)!important;border-color:var(--brand-line)!important}
+#app#app :is(.dataTable,.buyerRepeatTable,.buyerCampusTable,.psPortalRequestsTable) td{border-color:var(--brand-line)!important;color:var(--brand-deep)}
+#app#app :is(.dataTable,.buyerRepeatTable,.buyerCampusTable,.psPortalRequestsTable) tbody tr:hover{background:var(--brand-wash)!important}
+#app#app :is(.buyerRepeatTableWrap,.psPortalRequestsTableWrap,.tableWrap){border-color:var(--brand-line)!important}
+#app#app .adminShell{--admin-ink:var(--brand-deep);--admin-muted:var(--brand-muted);--admin-meta:var(--brand-muted);--admin-line:var(--brand-line);--admin-surface:#fff;--ps-paper:var(--brand-canvas)}
+#app#app .adminShell :is(.panel,.wsPanel,.mailPane,.workspacePanel,.crmPanel){background:#fff!important;border-color:var(--brand-line)!important}
+#app#app .adminShell :is(.adminWorkspaceHero,.workspaceHero,.wsHero,.businessHero){background:var(--brand-soft)!important;color:var(--brand-deep)!important}
+#app#app .adminShell [data-psc-workspace]>.wsHeader{background:linear-gradient(110deg,#d9eeeb,#edf7f5)!important;border-top:3px solid var(--brand-teal)!important}
+#app#app .adminShell .wsStats>:is(button,div){background:var(--brand-soft)!important;border-color:var(--brand-line)!important;color:var(--brand-deep)!important}
+#app#app .adminShell .wsStats>:nth-child(even){background:var(--brand-wash)!important}
+#app#app .adminShell :is(.wsSuggestion,.wsEmpty,.psDealNext,.psSalesLead){background:var(--brand-wash)!important;color:var(--brand-muted)!important}
+#app#app .adminShell :is(.wsPill,.avatarDot){background:var(--brand-soft)!important;color:var(--brand-deep)!important}
+#app#app .adminShell button.adminCommand:not(.danger){background:#fff!important;color:var(--brand-deep)!important;border-color:var(--brand-line-strong)!important}
+#app#app .adminShell button.adminCommand:is(.primary,.dark,.solid):not(.danger){background:var(--brand-action)!important;color:#fff!important;border-color:var(--brand-action)!important}
+#app#app .adminShell :is(.statCard,.metricCard,.wsMetric,.kpiCard){background:var(--brand-wash)!important;border:1px solid var(--brand-line)!important}
+#app#app .adminShell :is(.sidebar,.sideBar,.adminSidebar){background:var(--brand-deep)!important;color:#fff!important}
+#app#app .adminShell :is(.sidebar,.sideBar,.adminSidebar) :is(button,a){color:#d6eeea!important}
+#app#app .adminShell :is(.sidebar,.sideBar,.adminSidebar) :is(button,a).active{background:#ffffff16!important;color:#fff!important;border-color:var(--brand-amber)!important}
+
+/* Editorial pages, account entry and contact forms. */
+#app#app :is(.publicPageHero,.modelStoryHero,.modelHero,.ws50Hero):not(.cataloguePublicHero){background:var(--brand-soft)!important;color:var(--brand-deep)!important}
+#app#app .model46{--m46-ink:var(--brand-deep);--m46-muted:var(--brand-muted);--m46-line:var(--brand-line)}
+#app#app :is(.m46Hero,.m46Collections,.m46Memory){background:var(--brand-soft)!important;color:var(--brand-deep)!important}
+#app#app :is(.m46Practical,.workshopSignatureV50>article){background:var(--brand-wash)!important}
+#app#app :is(.m46CollectionCard,.m46RoughCard,.m46QuoteCard){background:#fff!important;border-color:var(--brand-line)!important}
+#app#app :is(.m46QuoteRow,.m46QuoteTop,.m46Journey li,.m46HistoryRow){border-color:var(--brand-line)!important}
+#app#app .m46StepNumber{color:var(--brand-action)!important}
+#app#app :is(.publicMappingNote,.skyLoginNote){background:var(--brand-soft)!important;color:var(--brand-deep)!important;border-color:var(--brand-line)!important}
+#app#app :is(.modelStoryCard,.model17FlowCard,.modelStoryBasket,.ws50Card,.workshopModuleCardV50){background:#fff!important;border-color:var(--brand-line)!important}
+#app#app :is(.ws50Card,.workshopModuleCardV50):nth-child(even){background:var(--brand-wash)!important}
+#app#app :is(.workshopModuleCardV50,.workshopGuideCardV50){background:var(--brand-soft)!important;color:var(--brand-deep)!important;border-color:var(--brand-line)!important}
+#app#app :is(.workshopModuleCardV50,.workshopGuideCardV50):nth-child(even){background:var(--brand-wash)!important}
+#app#app :is(.workshopModuleNavV50,.workshopSearchStripV50){border-color:var(--brand-line)!important;color:var(--brand-muted)!important}
+#app#app :is(.workshopModuleNavV50 button.active,.workshopArticleActions button){background:#fff!important;color:var(--brand-deep)!important;border-color:var(--brand-line-strong)!important}
+#app#app .loginPublicPage{background:var(--brand-canvas)!important}
+#app#app .loginPublicPage :is(.loginWrap,.v26LoginWrap,.loginIntro){background:transparent!important}
+#app#app .loginPublicPage .loginIntro::before,#app#app .loginPublicPage .loginIntro::after{display:none!important}
+#app#app .loginPublicPage .loginCard{background:#fff!important;border-color:var(--brand-line)!important;box-shadow:var(--brand-shadow)!important}
+#app#app :is(.startProspectForm,.v3927ContactForm,.prospectForm) :is(input:not([type=checkbox]):not([type=radio]),textarea,select){border-color:var(--brand-line-strong)!important;background:#fff!important;color:var(--brand-deep)!important}
+
+/* A deep teal closing band anchors every public page. The logo retains its colour
+   and sits on white, never filtered or recoloured. */
+#app#app .publicFooter{background:var(--brand-deep)!important;color:#d6eeea!important;border-top:4px solid var(--brand-amber)!important}
+#app#app .publicFooter :is(h2,h3,h4){color:#fff!important}
+#app#app .publicFooter :is(p,small){color:#d6eeea!important}
+#app#app .publicFooter :is(address,span,div){color:#d6eeea!important}
+#app#app .publicFooter :is(a,button){color:#d6eeea!important}
+#app#app .publicFooter :is(a,button):hover{color:var(--brand-amber)!important}
+#app#app .publicFooter img[src*="logo"]{background:#fff;border-radius:8px;padding:8px;box-sizing:content-box}
+@media(prefers-reduced-motion:reduce){#app#app :is(.button,.publicCatalogueCard,.productCard.pscEditorialCard){transition:none!important;transform:none!important}}
