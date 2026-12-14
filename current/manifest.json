@@ -138,7 +138,8 @@
     "current/styles/shopfront-family-banner.css",
     "current/styles/master-navigation.css",
     "current/styles/sky-system.css",
-    "current/styles/brand-palette.css"
+    "current/styles/brand-palette.css",
+    "current/styles/what-we-offer.css"
   ],
   "absorbed": {
     "v44-7-catalogue-update.js": "current/behaviour/catalogue-data-extension.js",
